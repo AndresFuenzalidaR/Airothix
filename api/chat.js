@@ -29,6 +29,10 @@ function getReply(text) {
     return 'Los plazos dependen del alcance de cada proyecto. Cuéntanos qué necesitas y podremos orientarte: https://www.airothix.cl/#contacto';
   }
 
+  if (/\b(escolar|colegio|colegios|escuela|escuelas)\b/.test(message)) {
+    return 'AIROTHIX está preparando Gestión Escolar para apoyar la organización de cuotas, tesorería, actividades y reportes. El producto está en piloto privado; puedes consultar disponibilidad en https://www.airothix.cl/#contacto';
+  }
+
   if (/\b(web|sitio|pagina|paginas|desarrollo|software)\b/.test(message)) {
     return 'AIROTHIX diseña y desarrolla sitios web y soluciones digitales a medida para empresas. ¿Buscas crear un sitio nuevo o mejorar uno que ya tienes?';
   }
