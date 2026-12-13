@@ -9,10 +9,10 @@
   <meta property="og:site_name" content="AIROTHIX">
   <meta property="og:url" content="https://www.airothix.cl/">
 
-  <meta name="description" content="Desarrollo web, CRM y automatización para empresas en Chile. Cuéntanos qué necesitas resolver y conversemos sobre una solución a tu medida." />
+  <meta name="description" content="Desarrollo web, CRM y automatización para empresas en Chile, además de Gestión Escolar en piloto privado. Cuéntanos qué necesitas resolver." />
   <meta name="theme-color" content="#020814" />
   <meta property="og:title" content="AIROTHIX | Desarrollo web y automatización" />
-  <meta property="og:description" content="Desarrollo web, CRM y automatización para empresas en Chile." />
+  <meta property="og:description" content="Desarrollo web, CRM, automatización y Gestión Escolar en piloto privado en Chile." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://www.airothix.cl/images/og-image.jpg" />
   <link rel="icon" href="/favicon.ico" />
@@ -564,6 +564,37 @@ footer{padding:42px 0;border-top:1px solid var(--line);color:var(--muted);backgr
 .solution-mini-card a:hover{
   color:var(--cyan);
 }
+.school-solution-feature{
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:24px;
+  align-items:center;
+  margin-top:4px;
+  padding:clamp(22px,3vw,34px);
+  border:1px solid rgba(24,213,255,.2);
+  border-radius:22px;
+  background:linear-gradient(115deg,rgba(10,23,48,.98),rgba(12,30,62,.94));
+}
+.school-solution-feature h3{
+  margin:0 0 8px;
+  font-size:clamp(1.25rem,2.2vw,1.7rem);
+}
+.school-solution-feature p{
+  max-width:760px;
+  margin:0;
+  color:var(--muted);
+  line-height:1.65;
+}
+.school-solution-status{
+  display:inline-flex;
+  margin-bottom:10px;
+  color:var(--cyan);
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
 @media(max-width:1050px){
   .solutions-layout{grid-template-columns:1fr}
   .solutions-carousel{grid-template-columns:repeat(2,1fr)}
@@ -579,6 +610,12 @@ footer{padding:42px 0;border-top:1px solid var(--line);color:var(--muted);backgr
   .solution-mini-card{
     min-width:82%;
     scroll-snap-align:start;
+  }
+  .school-solution-feature{
+    grid-template-columns:1fr;
+  }
+  .school-solution-feature .btn{
+    width:100%;
   }
 }
 
@@ -959,6 +996,7 @@ footer{padding:42px 0;border-top:1px solid var(--line);color:var(--muted);backgr
       <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
       <nav class="nav-links">
         <a href="#soluciones">Soluciones</a>
+        <a href="#solucion-escolar">Solución Escolar</a>
         <a href="#metodo">Método</a>
         <a href="#diagnostico">Diagnóstico</a>
         <a href="#nosotros">Nosotros</a>
@@ -1124,6 +1162,14 @@ footer{padding:42px 0;border-top:1px solid var(--line);color:var(--muted);backgr
         <a href="#contacto">Ver más <span>→</span></a>
       </article>
     </div>
+    <article class="school-solution-feature" id="solucion-escolar" aria-labelledby="school-solution-title">
+      <div>
+        <span class="school-solution-status">Producto en piloto privado</span>
+        <h3 id="school-solution-title">Gestión Escolar</h3>
+        <p>Estamos preparando una plataforma para apoyar a colegios y centros de padres en la organización de cuotas, tesorería, actividades y reportes, con acceso delimitado por establecimiento.</p>
+      </div>
+      <a href="#contacto" class="btn btn-primary">Consultar el piloto <span aria-hidden="true">↗</span></a>
+    </article>
   </div>
 </section>
 
@@ -1385,6 +1431,7 @@ footer{padding:42px 0;border-top:1px solid var(--line);color:var(--muted);backgr
               <option>Implementar un CRM</option>
               <option>Automatizar procesos</option>
               <option>Crear dashboards</option>
+              <option>Gestión Escolar</option>
               <option>Incorporar inteligencia artificial</option>
               <option>Otro desafío</option>
             </select>
@@ -1426,6 +1473,7 @@ footer{padding:42px 0;border-top:1px solid var(--line);color:var(--muted);backgr
         <span class="footer-title">NAVEGACIÓN</span>
         <div class="footer-links">
           <a href="#soluciones">Soluciones</a>
+          <a href="#solucion-escolar">Solución Escolar</a>
           <a href="#metodo">Método</a>
           <a href="#diagnostico">Diagnóstico</a>
           <a href="#contacto">Contacto</a>
