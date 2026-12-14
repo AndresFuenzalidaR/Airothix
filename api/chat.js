@@ -30,7 +30,7 @@ function getReply(text) {
   }
 
   if (/\b(escolar|colegio|colegios|escuela|escuelas)\b/.test(message)) {
-    return 'AIROTHIX está preparando Gestión Escolar para apoyar la organización de cuotas, tesorería, actividades y reportes. El producto está en piloto privado; puedes consultar disponibilidad en https://www.airothix.cl/#contacto';
+    return 'Gestión Escolar ya cuenta con una implementación funcional en un entorno privado de demostración. Apoya la organización de cuotas, tesorería, actividades y reportes; aún requiere completar el despliegue y las validaciones antes de su uso público. Consulta una demostración en https://www.airothix.cl/#contacto';
   }
 
   if (/\b(web|sitio|pagina|paginas|desarrollo|software)\b/.test(message)) {
